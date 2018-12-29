@@ -7,7 +7,7 @@ Welcome to the ylistack wiki!
 [Procd Framework](https://openwrt.org/docs/guide-developer/procd)
 [Init Scripts](https://openwrt.org/docs/guide-developer/procd-init-scripts)
 [UCI](https://openwrt.org/docs/guide-developer/config-scripting)
-[NETIFD Framework] (https://openwrt.org/docs/guide-developer/netifid)
+[NETIFD Framework](https://openwrt.org/docs/guide-developer/netifid)
 [networking](https://openwrt.org/docs/guide-developer/network-scripting)
 
 [Debugging](https://openwrt.org/docs/guide-developer/debugging)
