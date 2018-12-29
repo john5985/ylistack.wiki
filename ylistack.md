@@ -5,13 +5,18 @@ Welcome to the ylistack wiki!
 [UBUS Framework](https://openwrt.org/docs/guide-developer/ubus)
 
 [Procd Framework](https://openwrt.org/docs/guide-developer/procd)
+
 [Init Scripts](https://openwrt.org/docs/guide-developer/procd-init-scripts)
+
 [UCI](https://openwrt.org/docs/guide-developer/config-scripting)
+
 [NETIFD Framework](https://openwrt.org/docs/guide-developer/netifid)
+
 [networking](https://openwrt.org/docs/guide-developer/network-scripting)
 
 [Debugging](https://openwrt.org/docs/guide-developer/debugging)
 [gdb](https://openwrt.org/docs/guide-developer/gdb)
+
 [User Guide](https://openwrt.org/docs/guide-user/start)
 
 [Developer Overview](https://openwrt.org/docs/start)
