@@ -2,9 +2,7 @@ Welcome to the ylistack wiki!
 
 [OpenWRT/LEDE: System Boot Sequence](https://clockworkbird9.wordpress.com/2016/09/29/openwrtlede-system-boot-sequence/)
 
-Open Platform: OpenWRT
-UBUS Framework
-uBus https://openwrt.org/docs/guide-developer/ubus
+[UBUS Framework](https://openwrt.org/docs/guide-developer/ubus)
 
 Procd Framework
 Procd https://openwrt.org/docs/guide-developer/procd
